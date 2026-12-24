@@ -2,7 +2,7 @@
 
 ## Upstream URL
 
-https://github.com/apple-oss-distributions/file/tree/file-80.40.2
+https://github.com/apple-oss-distributions/file/tree/file-106
 
 ## Updating Source
 
